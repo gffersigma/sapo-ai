@@ -1,0 +1,9 @@
+
+{
+  "name": "SAPO - HUD Personal AI",
+  "description": "Sabelotodo Analizador de Pendejadas Obvias. HUD-style multimodal AI assistant with persistence and loud noise detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
